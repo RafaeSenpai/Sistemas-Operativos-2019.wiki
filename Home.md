@@ -8,11 +8,12 @@ Num sentido lato, o objectivo da unidade curricular é ajudar a ter uma visão c
 ### Capacidades:
 * Compreender a interação entre os diversos componentes do software de sistemas.
 * Selecionar estratégias de gestão de recursos adequadas à carga e capacidade do sistema.
-* Demonstrar capacidade de escrever pequenos programas concorrentes, controlando correctamente a interação entre atividades.
+* Demonstrar capacidade de escrever pequenos programas concorrentes, controlando corretamente a interação entre atividades.
 
 ### Conteúdos programáticos: 
 * Introdução aos sistemas operativos modernos; 
 * Gestão de processos: objetivos, estratégias de escalonamento; 
 * Noções de programação concorrente: comunicação e sincronização de processos e threads. 
 * Gestão de memória: sistemas de memória real e virtual, paginação e segmentação. 
-* Gestão de periféricos; Gestão de ficheiros.
+* Gestão de periféricos; 
+* Gestão de ficheiros.
